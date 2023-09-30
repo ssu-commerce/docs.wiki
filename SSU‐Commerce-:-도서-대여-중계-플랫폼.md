@@ -71,7 +71,7 @@
 |배송/픽업 위치 입력|배송 및 픽업할 위치를 입력 및 확인한다|
 |결제하기|결제 페이지로 넘어간다|
 
-
+<br/>
 - (마이페이지)주문 내역 페이지
 
 <img src="https://github.com/ssu-commerce/docs/assets/19261756/6f3d717e-e77c-4219-a442-03171e7ca4c4" width="500" height="500"/>
