@@ -32,4 +32,13 @@
 - 메인 페이지
 ![image](https://github.com/ssu-commerce/docs/assets/19261756/c797a376-a837-4a54-8af6-134c80b4d142)
 
+|Action|Descrption|
+|로그인|유저별로 로그인을 할 수 있다|
+|회원가입|유저별로 회원가입을 할 수 있다|
+|도서 검색|인증 상관없이 도서를 조회할 수 있다|
+|도서 상세 조회|책 1권을 선택하여 상세조회할 수 있다|
+
+- 상세 페이지
+![image](https://github.com/ssu-commerce/docs/assets/19261756/d8f4395b-8f2c-422b-a4fc-e883b0d1fbcb)
+
 
