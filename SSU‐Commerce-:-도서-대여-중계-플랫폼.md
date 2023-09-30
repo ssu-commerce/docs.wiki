@@ -32,13 +32,31 @@
 - 메인 페이지
 ![image](https://github.com/ssu-commerce/docs/assets/19261756/c797a376-a837-4a54-8af6-134c80b4d142)
 
-|Action|Descrption|
+- 인증을 위한 로그인/회원가입/로그아웃/마이페이지 Action을 할 수 있다.
+- 인증 상관없이 검색을 할 수 있다. (`도서명`, `저자` 로 filtering 할 수 있다)
+- 책의 overview 를 위해 `사진`, `도서명`, `저자`, `출판일`, `가격` 을 노출한다.
+- 한 페이지에 8개 항목을 노출하며 pagenation 을 제공한다.
+
+|Action|Description|
+|------|-----------|
 |로그인|유저별로 로그인을 할 수 있다|
 |회원가입|유저별로 회원가입을 할 수 있다|
 |도서 검색|인증 상관없이 도서를 조회할 수 있다|
 |도서 상세 조회|책 1권을 선택하여 상세조회할 수 있다|
 
+
 - 상세 페이지
 ![image](https://github.com/ssu-commerce/docs/assets/19261756/d8f4395b-8f2c-422b-a4fc-e883b0d1fbcb)
 
+- 장바구니 담기, 대여하기 Action을 할 수 있다.
+- 책에 대한 상세한 정보가 노출된다. (도서명, 책 요약, 저자, ISBN, 출판일, 카테고리, 책 주인, 가격, 대여 기간)
+- 다른 책을 검색할 수 있다.
 
+|Action|Description|
+|------|-----------|
+|장바구니 담기|책을 장바구니에 담아 한번에 결제할 수 있다|
+|바로 대여|대여할 수 있는 창으로 넘어간다|
+
+
+- 대여 페이지
+![image](https://github.com/ssu-commerce/docs/assets/19261756/b93a59dd-fcff-41e4-91d4-620f3d909da5)
