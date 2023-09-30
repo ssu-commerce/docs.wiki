@@ -44,6 +44,7 @@
 |도서 검색|인증 상관없이 도서를 조회할 수 있다|
 |도서 상세 조회|책 1권을 선택하여 상세조회할 수 있다|
 
+<br/>
 
 - 상세 페이지
 <img src="https://github.com/ssu-commerce/docs/assets/19261756/d8f4395b-8f2c-422b-a4fc-e883b0d1fbcb" width="500" height="500"/>
@@ -57,6 +58,7 @@
 |장바구니 담기|책을 장바구니에 담아 한번에 결제할 수 있다|
 |바로 대여|대여할 수 있는 창으로 넘어간다|
 
+<br/>
 
 - 대여 페이지
 <img src="https://github.com/ssu-commerce/docs/assets/19261756/b93a59dd-fcff-41e4-91d4-620f3d909da5" width="500" height="500"/>
@@ -72,6 +74,7 @@
 |결제하기|결제 페이지로 넘어간다|
 
 <br/>
+
 - (마이페이지)주문 내역 페이지
 
 <img src="https://github.com/ssu-commerce/docs/assets/19261756/6f3d717e-e77c-4219-a442-03171e7ca4c4" width="500" height="500"/>
