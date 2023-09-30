@@ -3,7 +3,7 @@
 
 # 관련 기술
 
-![image](https://github.com/ssu-commerce/docs/assets/19261756/c3fa5819-a1cc-4374-99cc-8147533a8080)
+<img src="https://github.com/ssu-commerce/docs/assets/19261756/c3fa5819-a1cc-4374-99cc-8147533a8080" width="700" height="700"/>
 
 ## 인프라
 - NCP
@@ -30,7 +30,7 @@
 ## Wire-Frame
 
 - 메인 페이지
-![image](https://github.com/ssu-commerce/docs/assets/19261756/c797a376-a837-4a54-8af6-134c80b4d142)
+<img src="https://github.com/ssu-commerce/docs/assets/19261756/c797a376-a837-4a54-8af6-134c80b4d142" width="500" height="500"/>
 
 - 인증을 위한 로그인/회원가입/로그아웃/마이페이지 Action을 할 수 있다.
 - 인증 상관없이 검색을 할 수 있다. (`도서명`, `저자` 로 filtering 할 수 있다)
@@ -46,7 +46,7 @@
 
 
 - 상세 페이지
-![image](https://github.com/ssu-commerce/docs/assets/19261756/d8f4395b-8f2c-422b-a4fc-e883b0d1fbcb)
+<img src="https://github.com/ssu-commerce/docs/assets/19261756/d8f4395b-8f2c-422b-a4fc-e883b0d1fbcb" width="500" height="500"/>
 
 - 장바구니 담기, 대여하기 Action을 할 수 있다.
 - 책에 대한 상세한 정보가 노출된다. (도서명, 책 요약, 저자, ISBN, 출판일, 카테고리, 책 주인, 가격, 대여 기간)
@@ -59,7 +59,7 @@
 
 
 - 대여 페이지
-![image](https://github.com/ssu-commerce/docs/assets/19261756/b93a59dd-fcff-41e4-91d4-620f3d909da5)
+<img src="https://github.com/ssu-commerce/docs/assets/19261756/b93a59dd-fcff-41e4-91d4-620f3d909da5" width="500" height="500"/>
 
 - 대여 방법을 선택한다. (픽업, 배송)
 - 대여하길 원하는 책이 표로 노출된다. 
@@ -73,4 +73,7 @@
 
 
 - (마이페이지)주문 내역 페이지
-![image](https://github.com/ssu-commerce/docs/assets/19261756/6f3d717e-e77c-4219-a442-03171e7ca4c4)
+
+<img src="https://github.com/ssu-commerce/docs/assets/19261756/6f3d717e-e77c-4219-a442-03171e7ca4c4" width="500" height="500"/>
+
+- 기간 (From ~ To) 내의 대여/배송/반납 이력을 확인한다. 
