@@ -80,3 +80,48 @@
 <img src="https://github.com/ssu-commerce/docs/assets/19261756/6f3d717e-e77c-4219-a442-03171e7ca4c4" width="500" height="500"/>
 
 - 기간 (From ~ To) 내의 대여/배송/반납 이력을 확인한다. 
+
+<br/>
+
+## 시스템 구조
+
+|Module|ENV|Description|
+|------|---|-----------|
+|Front App||화면 로직을 처리한다|
+|Book Server|JDK11, Spring Boot|도서의 라이프사이클에 대한 비지니스 로직을 수행한다|
+|Order Server|JDK11, Spring Boot|도서 대여/반납 등 비지니스 로직을 수행한다|
+|Auth Server|Kotlin, Spring Boot|인증에 대한 비지니스 로직을 수행한다|
+|Core Server|Kotlin, Spring Boot|Dependency, Exception 등 공통 로직을 처리한다|
+
+
+## ERD
+
+# 기능 명세서
+
+## Book Server
+### 도서 등록 (POST)
+  대여가능한 도서를 등록한다.
+
+### 도서 리스트 조회 (GET)
+  인증 무관하게 대여가능한 도서 리스트를 조회한다.  
+  `도서명`, `저자` 로 filtering 할 수 있다.
+
+### 도서 상세 조회 (GET)
+  인증 무관하게 도서에 대한 상제 정보를 조회한다.
+
+### 도서 수정 (PUT)
+  등록한 도서의 정보 (도서명, 대여비 등)을 수정한다.  
+  `PUT` 방식이므로 도서에 대한 모든 정보를 요청 파라미터에 담는다.
+
+### 도서 삭제 (DELETE)
+  기등록된 도서를 삭제한다.  
+  삭제된 도서는 더이상 `조회 API` 에서 노출되지 않는다.
+
+<br/>
+
+## Order Server
+### 도서 대여 (POST)
+  단건/다수 도서에 대한 대여 요청을 수행한다.
+  
+### 도서 반납 (POST)
+  대여된 도서 (단건/다수)에 대해 반납 요청을 수행한다.
