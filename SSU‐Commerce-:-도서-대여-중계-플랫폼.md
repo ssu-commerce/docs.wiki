@@ -1,23 +1,23 @@
-# 개요
+# 1. 개요
 책을 User To User 로 대여할 수 있는 중계 플랫폼을 개발한다.
 
-# 관련 기술
+# 2. 관련 기술
 
 ![image](https://github.com/ssu-commerce/docs/assets/19261756/c3fa5819-a1cc-4374-99cc-8147533a8080)
 
-## 인프라
+## 2.1 인프라
 - NCP
   - Kubernetes
   - Mysql
 
-## 언어 및 프레임워크
+## 2.2 언어 및 프레임워크
 - Java 11/Kotlin
 - Spring Boot 2.7
 
 
-# 프로젝트 설계
+# 3. 프로젝트 설계
 
-## 주요 기능
+## 3.1 주요 기능
 - 도서 조회 (리스트/단건)
 - 도서 등록
 - 도서 수정
@@ -25,9 +25,9 @@
 - 도서 대여
 - 도서 반납
 
-## Sequence Diagram
+## 3.2 Sequence Diagram
 
-## Wire-Frame
+## 3.3 Wire-Frame
 
 - 메인 페이지
 <img src="https://github.com/ssu-commerce/docs/assets/19261756/c797a376-a837-4a54-8af6-134c80b4d142" width="500" height="500"/>
@@ -83,7 +83,7 @@
 
 <br/>
 
-## 시스템 구조
+## 3.4 시스템 구조
 
 |Module|ENV|Description|
 |------|---|-----------|
@@ -94,34 +94,39 @@
 |Core Server|Kotlin, Spring Boot|Dependency, Exception 등 공통 로직을 처리한다|
 
 
-## ERD
+## 3.5 ERD
 
-# 기능 명세서
+# 4. 기능 명세서
 
-## Book Server
-### 도서 등록 (POST)
+## 4.1 Book Server
+- 도서 등록 (POST)
   대여가능한 도서를 등록한다.
 
-### 도서 리스트 조회 (GET)
+- 도서 리스트 조회 (GET)
   인증 무관하게 대여가능한 도서 리스트를 조회한다.  
   `도서명`, `저자` 로 filtering 할 수 있다.
 
-### 도서 상세 조회 (GET)
+- 도서 상세 조회 (GET)
   인증 무관하게 도서에 대한 상제 정보를 조회한다.
 
-### 도서 수정 (PUT)
+- 도서 수정 (PUT)
   등록한 도서의 정보 (도서명, 대여비 등)을 수정한다.  
   `PUT` 방식이므로 도서에 대한 모든 정보를 요청 파라미터에 담는다.
 
-### 도서 삭제 (DELETE)
+- 도서 삭제 (DELETE)
   기등록된 도서를 삭제한다.  
   삭제된 도서는 더이상 `조회 API` 에서 노출되지 않는다.
 
 <br/>
 
-## Order Server
-### 도서 대여 (POST)
+## 4.2 Order Server
+- 도서 대여 (POST)
   단건/다수 도서에 대한 대여 요청을 수행한다.
   
-### 도서 반납 (POST)
+- 도서 반납 (POST)
   대여된 도서 (단건/다수)에 대해 반납 요청을 수행한다.
+
+## 4.3 Order Server
+
+## 4.4 Core Server
+
