@@ -95,9 +95,9 @@
 |------|---|-----------|
 |Front App||화면 로직을 처리한다|
 |Book Server|JDK11, Spring Boot|도서의 라이프사이클에 대한 비지니스 로직을 수행한다|
-|Order Server|JDK11, Spring Boot|도서 대여/반납 등 비지니스 로직을 수행한다|
+|Order Server|JDK11, Spring Boot|도서 대여/반납/장바구니 등 비지니스 로직을 수행한다|
 |Auth Server|Kotlin, Spring Boot|인증에 대한 비지니스 로직을 수행한다|
-|Core Server|Kotlin, Spring Boot|Dependency, Exception 등 공통 로직을 처리한다|
+|Core Lib|Kotlin, Spring Boot|Dependency, Exception 등 공통 로직을 처리한다|
 
 
 ## 3.5 ERD
