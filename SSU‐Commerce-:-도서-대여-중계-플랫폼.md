@@ -11,9 +11,11 @@
   - Mysql
 
 ## 2.2 언어 및 프레임워크
-- Java 11/Kotlin
+- JDK11/Kotlin
 - Spring Boot 2.7
 
+## 2.3 미들웨어
+- Redis
 
 # 3. 프로젝트 설계
 
