@@ -15,7 +15,11 @@
 - Spring Boot 2.7
 
 ## 2.3 미들웨어
-- Redis
+- Redis  
+  cache, lock 을 위해 사용한다
+
+- Helm, ArgoCD. Github Action  
+  CI/CD 를 위해 사용한다
 
 # 3. 프로젝트 설계
 
