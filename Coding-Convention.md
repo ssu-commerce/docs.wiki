@@ -10,6 +10,7 @@
 ## 1.2 Service
   - rollback plan 을 가지고 있어야한다.
   - `boolean`, `integer`의 리턴타입은 지양한다.
+    - is~ Method 에서만 사용한다.
 
 ## 1.3 Model
   - dto 간 데이터 변환은 mapstruct 를 사용한다.
