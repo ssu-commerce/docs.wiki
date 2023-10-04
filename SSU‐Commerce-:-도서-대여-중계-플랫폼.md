@@ -139,5 +139,5 @@
 
 ## 4.3 Order Server
 
-## 4.4 Core Server
+## 4.4 Core Lib
 
