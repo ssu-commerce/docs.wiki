@@ -32,6 +32,10 @@
 - 도서 반납
 
 ## 3.2 Sequence Diagram
+![ssu-commerce-sequence-borrow-책 대여](https://github.com/ssu-commerce/docs/assets/85390127/fb6f37a4-80b9-4c7a-b3fb-3c9d43067939)
+![ssu-commerce-sequence-borrow-실패 - Book](https://github.com/ssu-commerce/docs/assets/85390127/6f7f1ec6-3d7a-40a7-a62a-1f151dafbf45)
+![ssu-commerce-sequence-borrow-실패 - 결제](https://github.com/ssu-commerce/docs/assets/85390127/0bb8b755-8b75-4287-be2c-e0129f7cb16c)
+![ssu-commerce-sequence-borrow-실패 - Order](https://github.com/ssu-commerce/docs/assets/85390127/8a452c58-7469-4cca-920d-e9d488e7a285)
 
 ## 3.3 Wire-Frame
 
@@ -101,6 +105,7 @@
 
 
 ## 3.5 ERD
+![ssu-commerce-erd](https://github.com/ssu-commerce/docs/assets/85390127/7c3618c0-2c86-4096-84de-dfb7d85b816f)
 
 # 4. 기능 명세서
 
