@@ -36,6 +36,9 @@
 ![ssu-commerce-sequence-borrow-실패 - Book](https://github.com/ssu-commerce/docs/assets/85390127/6f7f1ec6-3d7a-40a7-a62a-1f151dafbf45)
 ![ssu-commerce-sequence-borrow-실패 - 결제](https://github.com/ssu-commerce/docs/assets/85390127/0bb8b755-8b75-4287-be2c-e0129f7cb16c)
 ![ssu-commerce-sequence-borrow-실패 - Order](https://github.com/ssu-commerce/docs/assets/85390127/8a452c58-7469-4cca-920d-e9d488e7a285)
+![ssu-commerce-sequence-borrow-책 반납](https://github.com/ssu-commerce/docs/assets/85390127/fb84a8f7-ad73-4ecd-b00b-e9b36b0e896c)
+![ssu-commerce-sequence-borrow-책 반납 - 실패](https://github.com/ssu-commerce/docs/assets/85390127/e5f4bf9c-0b75-4b00-a6a6-a173fa3b1aef)
+
 
 ## 3.3 Wire-Frame
 
