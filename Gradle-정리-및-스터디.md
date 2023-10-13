@@ -46,10 +46,14 @@ implementation과 달리 api는 현재 프로젝트 이외에 모든 하위 프�
 
 ## settings.gradle
 
+![image](https://github.com/ssu-commerce/docs/assets/85390127/71c3128c-e94a-43be-886b-da0cc67a1cec)
+
 - 프로젝트에 대한 설정 정보를 포함
-- ssu-commerce는 core library 포함하여야 하기 때문에 그에 대한 내용을 settings.gradle에 포함시킨다.
+- ssu-commerce는 core library를 포함하여야 하기 때문에 그에 대한 내용을 settings.gradle에 포함시킨다.
 
 ## gradle.properties
+
+![image](https://github.com/ssu-commerce/docs/assets/85390127/d91077f8-793d-4de4-ac1a-245ae51b956b)
 
 - 프로젝트에서 공통적으로 사용할 내용들을 정의
 - 여러개의 build.gradle 에서 사용할 내용들을 모아두었다.
