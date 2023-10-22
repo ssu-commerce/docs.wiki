@@ -22,7 +22,7 @@ metadata:
   labels:
     app: ssu-commerce
 data:
-  .dockerconfigjson: eyJhdXRocyI6eyJnaGNyLmlvIjp7ImF1dGgiOiJZMmh2YUdGdWFtOXZPbWRvY0Y4eFUxQkpibVZQZW1wRGRXUTBWR1JWZDJ4T05EUldjREZ3YkVSNldrd3hUV3hOTVVvPSJ9fX0=
+  .dockerconfigjson: +bbde=bnnn
 
 $ kubectl create -f dockerconfigjson.yaml -n ssu-commerce
 ```
