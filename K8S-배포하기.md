@@ -63,3 +63,4 @@ helm install ssu-commerce github-stable/ssu-commerce -n ssu-commerce
 # REF
 https://stackoverflow.com/questions/62901288/how-to-use-imagepullsecrets-in-helm-3
 https://dev.to/asizikov/using-github-container-registry-with-kubernetes-38fb
+https://happycloud-lee.tistory.com/5
