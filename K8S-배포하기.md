@@ -53,7 +53,7 @@ helm repo index ./stable
 
 ```
 helm repo update
-helm upgrade ssu-commerce -n ssu-commerce
+helm upgrade ssu-commerce github-stable/ssu-commerce -n ssu-commerce
 
 # upgrade 가 안되면...
 helm delete ssu-commerce -n ssu-commerce
