@@ -11,7 +11,7 @@ CREATE TABLE order_item (
     id BINARY(16) NOT NULL,
     book_id BINARY(16) NOT NULL,
     order_id BINARY(16) NOT NULL,
-    order_state VARCHAR(255) NOT NULL,
+    order_state VARCHAR(20) NOT NULL,
     started_at DATETIME NOT NULL,
     end_at DATETIME NOT NULL,
     PRIMARY KEY (id)
