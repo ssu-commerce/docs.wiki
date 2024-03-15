@@ -132,7 +132,7 @@
 
 <img src="https://github.com/ssu-commerce/docs/assets/19261756/6f3d717e-e77c-4219-a442-03171e7ca4c4" width="500" height="500"/>
 
-- 기간 (From ~ To) 내의 대여중/대여 대기중/배송중/반납 대기중/반납완료 이력을 확인한다. 
+- 기간 (From ~ To) 내의 대여중/예약중/반납완료 이력을 확인한다. 
 
 <br/>
 
