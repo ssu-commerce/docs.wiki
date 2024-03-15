@@ -56,14 +56,16 @@ CREATE TABLE book (
     isbn VARCHAR(255) NOT NULL,
     category_id BINARY(16) NOT NULL,
     book_state VARCHAR(255) NOT NULL,
-    PRIMARY KEY (id),
-    CONSTRAINT fk_book_category FOREIGN KEY (category_id) REFERENCES category(id)
+    PRIMARY KEY (id)
 );
 
 CREATE TABLE image (
     id BINARY(16) NOT NULL,
     book_id BINARY(16) NOT NULL,
-    PRIMARY KEY (id),
-    CONSTRAINT fk_image_book FOREIGN KEY (book_id) REFERENCES book(id)
+    PRIMARY KEY (id)
 );
+
+# ALTER TABLE book ADD CONSTRAINT fk_book_category FOREIGN KEY (category_id) REFERENCES category(id);
+# ALTER TABLE image ADD CONSTRAINT fk_image_book FOREIGN KEY (book_id) REFERENCES book(id)
+
 ```
