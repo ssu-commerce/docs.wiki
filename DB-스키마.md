@@ -1,4 +1,5 @@
 # Order
+```sql
 CREATE TABLE orders (
     id BINARY(16) NOT NULL,
     ordered_at DATETIME,
@@ -28,4 +29,5 @@ CREATE TABLE order_cart_item (
     order_cart_id BINARY(16) NOT NULL,
     added_at DATETIME,
     PRIMARY KEY (id)
-)
+);
+```
