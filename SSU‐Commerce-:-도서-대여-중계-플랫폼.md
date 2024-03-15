@@ -81,7 +81,16 @@
 <img src="https://github.com/ssu-commerce/docs/assets/19261756/d8f4395b-8f2c-422b-a4fc-e883b0d1fbcb" width="500" height="500"/>
 
 - 장바구니 담기, 대여하기 Action을 할 수 있다.
-- 책에 대한 상세한 정보가 노출된다. (도서명, 책 요약, 저자, ISBN, 출판일, 카테고리, 책 주인, 가격, 대여 기간)
+- 책에 대한 상세한 정보가 노출된다.
+  - 도서명
+  - 책 요약
+  - 저자
+  - ISBN
+  - 출판일
+  - 카테고리
+  - 책 주인
+  - 가격
+  - 대여 기간
 - 다른 책을 검색할 수 있다.
 
 |Action|Description|
