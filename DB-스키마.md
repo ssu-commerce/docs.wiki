@@ -48,7 +48,7 @@ CREATE TABLE book (
     writer VARCHAR(255) NOT NULL,
     price BIGINT NOT NULL,
     share_price BIGINT NOT NULL,
-    coment TEXT,
+    comment TEXT,
     start_borrow_day TIMESTAMP NOT NULL,
     end_borrow_day TIMESTAMP NOT NULL,
     owner_id BINARY(16) NOT NULL,
