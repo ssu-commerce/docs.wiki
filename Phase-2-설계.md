@@ -3,7 +3,7 @@
 
 # 2. 관련 기술
 
-![스크린샷 2024-05-12 154251](https://github.com/ssu-commerce/docs/assets/85390127/283af074-4f23-4495-b29d-608e7284c456)
+![a](https://github.com/ssu-commerce/docs/assets/85390127/bfcbf640-199c-42ee-a541-245e79ef8489)
 
 
 ## 2.1 인프라
