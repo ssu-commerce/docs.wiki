@@ -3,7 +3,8 @@
 
 # 2. 관련 기술
 
-![ssu-commerce-infra](https://github.com/ssu-commerce/docs/assets/85390127/f604013c-a5f0-44e2-bcb0-aae4ac4be67f)
+![ssu-commerce-infra-20240512](https://github.com/ssu-commerce/docs/assets/85390127/7eb5ca54-68c8-47b4-b57d-91203ec96589)
+
 
 ## 2.1 인프라
 - NCP
