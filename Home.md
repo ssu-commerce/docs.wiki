@@ -1,7 +1,7 @@
 Welcome to the docs wiki!
 
 # 1. 설계
-
+[Phase2 설계](https://github.com/ssu-commerce/docs/wiki/Phase-2-%EC%84%A4%EA%B3%84)
 
 # 2. 리서치
 
