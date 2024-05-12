@@ -7,4 +7,4 @@ Welcome to the docs wiki!
 
 
 # 3. 회의
-https://github.com/ssu-commerce/docs/wiki/2024.05.08-%ED%9A%8C%EC%9D%98%EB%A1%9D
+[2024.05.08](https://github.com/ssu-commerce/docs/wiki/2024.05.08-%ED%9A%8C%EC%9D%98%EB%A1%9D)
