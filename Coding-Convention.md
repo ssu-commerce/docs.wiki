@@ -15,9 +15,12 @@
 ## 1.3 Model
   - dto 간 데이터 변환은 mapstruct 를 사용한다.
 
+
 ## 1.4 Repository
   - JPA QueryDSL 을 사용한다.
   - update 시 JPA 영속성 컨텍스트를 사용한다.
+  - table 의 pk 는 `id` 가 아닌 `명시적 id`(book_id, order_id...) 를 사용한다.
+
 
 ## 1.5 Test
   - Controller, Service, Repository 의 단위 테스트를 작성한다.
